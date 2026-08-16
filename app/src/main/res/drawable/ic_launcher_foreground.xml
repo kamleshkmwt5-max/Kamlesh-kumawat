@@ -1,0 +1,64 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Outer Rounded Film Frame -->
+    <path
+        android:pathData="M30,26 L78,26 A8,8 0 0,1 86,34 L86,74 A8,8 0 0,1 78,82 L30,82 A8,8 0 0,1 22,74 L22,34 A8,8 0 0,1 30,26 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="22"
+                android:startY="26"
+                android:endX="86"
+                android:endY="82"
+                android:type="linear">
+                <item android:color="#7C4DFF" android:offset="0.0" />
+                <item android:color="#00E5FF" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Inner Dark Screen -->
+    <path
+        android:fillColor="#151226"
+        android:pathData="M32,32 L76,32 A4,4 0 0,1 80,36 L80,72 A4,4 0 0,1 76,76 L32,76 A4,4 0 0,1 28,72 L28,36 A4,4 0 0,1 32,32 Z" />
+
+    <!-- Film Sprocket holes top -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M26,29h4v3h-4z M36,29h4v3h-4z M46,29h4v3h-4z M58,29h4v3h-4z M68,29h4v3h-4z M78,29h4v3h-4z" />
+
+    <!-- Film Sprocket holes bottom -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M26,76h4v3h-4z M36,76h4v3h-4z M46,76h4v3h-4z M58,76h4v3h-4z M68,76h4v3h-4z M78,76h4v3h-4z" />
+
+    <!-- Central Glowing Play Triangle -->
+    <path
+        android:pathData="M48,42 L66,54 L48,66 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="48"
+                android:startY="42"
+                android:endX="66"
+                android:endY="66"
+                android:type="linear">
+                <item android:color="#FF007F" android:offset="0.0" />
+                <item android:color="#FFB300" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Sparkle/Scissors cut star at top right -->
+    <path
+        android:fillColor="#00E5FF"
+        android:pathData="M78,24 L80,30 L86,32 L80,34 L78,40 L76,34 L70,32 L76,30 Z" />
+
+    <!-- Small sparkle at bottom left -->
+    <path
+        android:fillColor="#FF4081"
+        android:pathData="M24,70 L25,73 L28,74 L25,75 L24,78 L23,75 L20,74 L23,73 Z" />
+</vector>

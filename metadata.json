@@ -1,0 +1,6 @@
+{
+  "name": "Kamlesh Video Editor",
+  "description": "Professional CapCut-style mobile video editor with multi-clip timeline, AI captions, filters, transitions, audio mixing, and 4K export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
